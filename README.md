@@ -5,8 +5,8 @@
 **What does your computer give away about you?** I build privacy and security tooling for Linux and check exactly that.
 
 - **Network:** the red line is real. Brave's window with Tor could show a site your real address. I [reported it](https://witteshadovv.dev/notes/brave-tor-sidebar-favicon-leak/), and [the fix](https://github.com/brave/brave-core/pull/40214) was out six days later. I also maintain [Portmaster](https://witteshadovv.dev/notes/portmaster-on-nixos/), a firewall for single apps, in nixpkgs.
-- **Apps:** [flatnix](https://github.com/WitteShadovv/flatnix) puts most desktop apps on NixOS in a box. Early stage: some can still get out.
-- **System:** [nixos-selinux](https://github.com/WitteShadovv/nixos-selinux) is meant to keep one break-in from reaching everything. Experimental.
+- **Apps:** [flatnix](https://github.com/WitteShadovv/flatnix) runs your NixOS desktop apps in a sandbox. Each app gets the permissions Flathub lists for it.
+- **System:** [nixos-selinux](https://github.com/WitteShadovv/nixos-selinux) brings Fedora's SELinux policy to NixOS. A break-in stays in the service it hit.
 - **Disk:** [NAILS](https://github.com/WitteShadovv/nails) opens a hidden session on an ordinary system. Alpha, from my [master's thesis](https://urn.kb.se/resolve?urn=urn:nbn:se:su:diva-256198), where I [searched the disk](https://witteshadovv.dev/notes/forensic-residue-hidden-nixos/) for traces.
 
 <details>
